@@ -35,7 +35,7 @@ function App() {
                   Star Wars Explorer est une application qui vous permet
                   d'explorer le monde de Star Wars.
                 </p>
-                <div>{data}</div>
+                {/* <div>{data}</div> */}
               </>
             }
           />
