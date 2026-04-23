@@ -4,7 +4,7 @@ import Film from "./pages/Film";
 import Personnage from "./pages/Personnage";
 import Planete from "./pages/Planete";
 import FilmDetails from "./pages/FilmsDetails";
-import { Route, Routes,useParams } from "react-router";
+import { Route, Routes } from "react-router";
 import Header from "./components/header";
 
 
@@ -35,7 +35,6 @@ function App() {
                   Star Wars Explorer est une application qui vous permet
                   d'explorer le monde de Star Wars.
                 </p>
-                <div>{data.films}</div>
               </>
             }
           />
